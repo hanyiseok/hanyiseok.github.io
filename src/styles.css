@@ -42,15 +42,16 @@ html{scroll-behavior:smooth}body{margin:0;background:#fff}a,summary{-webkit-tap-
   background:var(--hs-ink);
   border:1px solid transparent;
 }
-@media (hover:hover) {
-  #site .hs-contact-links > a:not(.hs-primary-link):hover {
-    background:var(--hs-soft);
-    border-color:#9daaa5;
-  }
-  #site .hs-contact-links > a.hs-primary-link:hover {background:var(--hs-accent)}
+#site .hs-site .hs-contact-links > a:is(:hover, :focus-visible) {
+  background:var(--hs-accent);
+  border-color:var(--hs-accent);
+  color:var(--hs-paper);
 }
-#site .hs-contact-links > a:not(.hs-primary-link):active {background:var(--hs-line);border-color:var(--hs-muted)}
-#site .hs-contact-links > a.hs-primary-link:active {background:#1d4c3f}
+#site .hs-site .hs-contact-links > a:active {
+  background:#1d4c3f;
+  border-color:#1d4c3f;
+  color:var(--hs-paper);
+}
 #site .hs-intro p {color:#414c48;max-width:42ch}
 #site .hs-section-heading {display:flex;justify-content:space-between;align-items:baseline;}
 #site .hs-text-link {color:var(--hs-accent)!important;display:inline-flex;align-items:center;white-space:normal}
