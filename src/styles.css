@@ -478,6 +478,7 @@ html{scroll-behavior:smooth}body{margin:0;background:#fff}a,summary{-webkit-tap-
 @container (max-width:340px) {
   #site .hs-site>header,#site .hs-site>main,#site .hs-site>footer {--hs-gutter:16px}
   #site .hs-step-meta {grid-template-columns:1fr}
+  #site .hs-contact-links > a {padding-inline:10px}
   #site .hs-footer-links {column-gap:16px}
 }
 
