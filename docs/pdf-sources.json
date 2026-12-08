@@ -1,15 +1,15 @@
 {
   "export_date": "2026-11-05",
-  "method": "Microsoft Word PDF exports; latest CV exported from the supplied DOCX on 2026-11-30; reports and project briefs retained",
+  "method": "Microsoft Word PDF exports; latest CV exported from the supplied DOCX on 2026-12-08; reports and project briefs retained",
   "sources_unchanged": true,
   "documents": [
     {
       "source": "Hanyi_Seok_CV_Common_Full_20261130.docx",
-      "source_sha256": "00bc821e543bd5b52988da25835d8659b4e2016e49201f02735203746a687491",
+      "source_sha256": "90eb97aa0f37cc296a5dccc85888e6f42597f3163051432a5533708ffa2149a5",
       "pdf": "Hanyi_Seok_CV.pdf",
-      "pdf_sha256": "d83ecb35a68f31673dc57db17261fae4484532640c0ab1dfb46f2d9108c28efd",
+      "pdf_sha256": "54910ae2b59b725c7b6527fe83fbf2993a096ca16c7d1c6d2a03f6e53b8d42d6",
       "pages": 3,
-      "updated_date": "2026-11-30"
+      "updated_date": "2026-12-08"
     },
     {
       "source": "HFMC 2D Model.docx",
@@ -90,5 +90,5 @@
       "source_pdf": "Campus_Carbon_Neutrality_Project_Description_Hanyi_Seok_20261031.pdf"
     }
   ],
-  "verified_date": "2026-11-30"
+  "verified_date": "2026-12-08"
 }
